@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.mattskowron-dev/task-relay-discovery",
+  "description": "Discovery-only MCP server for Task Relay F1-F5 x402 paid machine job contracts. Lists and matches jobs; does not execute paid work or hold wallets.",
+  "title": "Task Relay Discovery",
+  "websiteUrl": "https://task-relay-production.up.railway.app/.well-known/task-relay.json",
+  "repository": {
+    "url": "https://github.com/mattskowron-dev/task-relay-discovery-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://task-relay-discovery-mcp-production.up.railway.app/mcp"
+    }
+  ]
+}

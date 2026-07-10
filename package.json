@@ -1,0 +1,36 @@
+{
+  "name": "task-relay-discovery-mcp",
+  "version": "1.0.0",
+  "description": "Discovery-only MCP server exposing Task Relay F1-F5 paid job contracts. No paid execution.",
+  "type": "module",
+  "bin": {
+    "task-relay-discovery-mcp": "./dist/index.js"
+  },
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "start:http": "node dist/http.js",
+    "test": "node --test dist/jobs.test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "mcp",
+    "x402",
+    "task-relay",
+    "discovery"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "express": "^4.21.2",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/node": "^22.13.10",
+    "typescript": "^5.8.2"
+  }
+}
